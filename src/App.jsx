@@ -1,5 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
+import { UserProfile } from './components/UserProfile';
 
 const Container = styled.div`
   max-width: 1200px;
@@ -43,6 +44,7 @@ function App() {
       
       <Content>
         <p>This is a simple skeleton website with no accessibility violations.</p>
+        <UserProfile />
       </Content>
     </Container>
   );
